@@ -1,0 +1,1 @@
+* LedFx version [0.10.7](https://github.com/LedFx/LedFx/releases/tag/v0.10.7)
