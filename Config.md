@@ -2,6 +2,6 @@
 
 `Settings` > `Integrations` > `Plus` > `LedFx`
 
-For authorization, use the ip of your router and its password
+To connect, enter the ip address and port. And also if you use basic auth, enter the user and password.
 
 ❗ Via YAML (legacy way) not supported
